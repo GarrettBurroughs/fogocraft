@@ -5,18 +5,16 @@
 <h1 align="center">Fogocraft</h1>
 
 <p align="center">
-  <b>1.7.10 Voltz Modpack</b> &bull; The 1.7.10 Pack <code>v0.10.15</code> + MFFS + AE2 Easy Craft + Auto-Updates
+  <b>Tech, Missiles, Force Fields &amp; Custom Quests</b>
 </p>
 
 ---
 
 ### What's Inside
-- **DefenseTech (ICBM)** & **Mekanism** *(built into The 1.7.10 Pack)*
-- **Modular Force Field Systems** (`MFFS-1.7.10-4.0.0b164.jar` + `VoltzEngine-1.7.10-1.11.0b491-withCodingLib0.2.8.jar`)
-- **AE2 Easy Craft** (`ae2easycraft-14696dd-gtnhnei.jar`, patched for GTNH NEI)
-- **Automatic Pre-Launch Updates** (`fogocraft-updater.jar`) — checks `manifest.json` on every launch and syncs any new/updated mods automatically without touching your settings or waypoints!
-- **Custom Fogocraft Branding** — custom launcher icon, server icon/MOTD, and custom title-screen splashes
-- **Multiplayer server pre-added:** `lr-generation.tun.ply.gg`
+- **Guided Questbook** — 4 beginner-friendly chapters (25 quests) covering Tinkers' Construct, Thermal Expansion, Mekanism, Big Reactors, Applied Energistics 2, Modular Force Fields, and Missiles, with fun quality-of-life rewards!
+- **Tech, Storage & Warfare** — Mekanism, Thermal Expansion, Big Reactors, Applied Energistics 2 (with Easy Craft), Modular Force Field Systems (MFFS), and DefenseTech Missiles.
+- **Automatic Pre-Launch Updates** — new quests, configs, and mods sync automatically whenever you click **Launch** in PrismLauncher (without touching your keybinds or waypoints).
+- **Server Pre-Configured** — `lr-generation.tun.ply.gg` is already in your Multiplayer list.
 
 ## How to Install on Windows (From Zero to Playing)
 
@@ -26,6 +24,6 @@
    - Click **Add Instance -> Import**
    - Paste this URL and click **OK**:
      ```
-     https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.2/Fogocraft-v1.0.2.zip
+     https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.3/Fogocraft-v1.0.3.zip
      ```
-4. **Launch & Play:** Click **Launch** (future modpack updates download automatically before Minecraft opens), then go to **Multiplayer -> Fogocraft** (`lr-generation.tun.ply.gg`)!
+4. **Launch & Play:** Click **Launch**, then go to **Multiplayer -> Fogocraft** (`lr-generation.tun.ply.gg`)!

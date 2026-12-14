@@ -1,25 +1,40 @@
 {
-  "version": "v1.0.2",
+  "version": "v1.0.3",
   "files": [
     {
       "path": "mods/ae2easycraft-14696dd-gtnhnei.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.2/ae2easycraft-14696dd-gtnhnei.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.3/ae2easycraft-14696dd-gtnhnei.jar",
       "sha256": "6c4d25490c2ac6b4b36a98ef6255b7bb03962e79981f947c1a84cd7e9cdb1c7e"
     },
     {
       "path": "mods/MFFS-1.7.10-4.0.0b164.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.2/MFFS-1.7.10-4.0.0b164.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.3/MFFS-1.7.10-4.0.0b164.jar",
       "sha256": "ee709b1780c7695c3ae73434ecb46e6a8d4b818f586c506af4e09594bb8f7934"
     },
     {
       "path": "mods/VoltzEngine-1.7.10-1.11.0b491-withCodingLib0.2.8.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.2/VoltzEngine-1.7.10-1.11.0b491-withCodingLib0.2.8.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.3/VoltzEngine-1.7.10-1.11.0b491-withCodingLib0.2.8.jar",
       "sha256": "981f1caaa4b9258b347fb3ebbe38f7108a13309d757a21a63b923b6866912fb4"
     },
     {
       "path": "resourcepacks/Fogocraft-Branding.zip",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.2/Fogocraft-Branding.zip",
-      "sha256": "0e9cb1f9a74c9b784d8f894f848473b565d6d3721b09d510ad670ddf2101f242"
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.3/Fogocraft-Branding.zip",
+      "sha256": "52638e1498d87daa25f13ec49359024bbd546affd13aa7ea0ea1f8091ad81025"
+    },
+    {
+      "path": "config/hqm/quests.hqm",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.3/quests.hqm",
+      "sha256": "7eeb9c75ef3892f5b2f4b3798c05c16183638c255e792c00c1ee7008d32a0d08"
+    },
+    {
+      "path": "config/hqm/front.png",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.3/front.png",
+      "sha256": "a9e731109422929dd204e353a510a95b2022f4e9191b06129b773f535151cbd4"
+    },
+    {
+      "path": "config/hqm/hqmconfig.cfg",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.3/hqmconfig.cfg",
+      "sha256": "61c3192dc3afb467e146b6a6185cc7e418c8b1de8ffcad16331904d0ea88eee1"
     }
   ],
   "remove": []

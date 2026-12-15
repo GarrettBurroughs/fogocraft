@@ -24,6 +24,6 @@
    - Click **Add Instance -> Import**
    - Paste this URL and click **OK**:
      ```
-     https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.12/Fogocraft-v1.0.12.zip
+     https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/Fogocraft-v1.0.13.zip
      ```
 4. **Launch & Play:** Click **Launch**, then go to **Multiplayer -> Fogocraft** (`lr-generation.tun.ply.gg`)!

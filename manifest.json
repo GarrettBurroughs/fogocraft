@@ -1,109 +1,109 @@
 {
-  "version": "v1.0.13",
+  "version": "v1.0.14",
   "files": [
     {
       "path": "mods/ae2easycraft-14696dd-gtnhnei.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/ae2easycraft-14696dd-gtnhnei.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/ae2easycraft-14696dd-gtnhnei.jar",
       "sha256": "6c4d25490c2ac6b4b36a98ef6255b7bb03962e79981f947c1a84cd7e9cdb1c7e"
     },
     {
       "path": "mods/MFFS-1.7.10-4.0.0b164.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/MFFS-1.7.10-4.0.0b164.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/MFFS-1.7.10-4.0.0b164.jar",
       "sha256": "ee709b1780c7695c3ae73434ecb46e6a8d4b818f586c506af4e09594bb8f7934"
     },
     {
       "path": "mods/VoltzEngine-1.7.10-1.11.0b491-withCodingLib0.2.8.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/VoltzEngine-1.7.10-1.11.0b491-withCodingLib0.2.8.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/VoltzEngine-1.7.10-1.11.0b491-withCodingLib0.2.8.jar",
       "sha256": "981f1caaa4b9258b347fb3ebbe38f7108a13309d757a21a63b923b6866912fb4"
     },
     {
       "path": "mods/AgriCraft-1.7.10-1.5.0.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/AgriCraft-1.7.10-1.5.0.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/AgriCraft-1.7.10-1.5.0.jar",
       "sha256": "b1d847e0b3ef0286dcf40b5793e7a7057af79740d83797f70d45b9906f1af102"
     },
     {
       "path": "mods/BrandonsCore-1.0.0.12.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/BrandonsCore-1.0.0.12.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/BrandonsCore-1.0.0.12.jar",
       "sha256": "504117d13d75c6dd0950350585e641993bfb67d9abbdd03e115c78416b387580"
     },
     {
       "path": "mods/Draconic-Evolution-1.7.10-1.0.2h.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/Draconic-Evolution-1.7.10-1.0.2h.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/Draconic-Evolution-1.7.10-1.0.2h.jar",
       "sha256": "1c52495658bd0b4d4c024d752140e0d147230e906eda7a5b9deb333d687c7971"
     },
     {
       "path": "mods/VeinMiner-1.7.10-0.36.0.496+28a7f13.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/VeinMiner-1.7.10-0.36.0.496+28a7f13.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/VeinMiner-1.7.10-0.36.0.496+28a7f13.jar",
       "sha256": "943e94b9f14f1462088e93dc3f18a59ef7b9a2e8462ef58293aeb37838d507a0"
     },
     {
       "path": "mods/IguanaTinkerTweaks-1.7.10-2.1.6.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/IguanaTinkerTweaks-1.7.10-2.1.6.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/IguanaTinkerTweaks-1.7.10-2.1.6.jar",
       "sha256": "c6dedaaae56dc63d224e1f3ac58e540fb61d2b98da4ad7e53fd98c24d728c7fb"
     },
     {
       "path": "mods/ExtraTiC-1.7.10-1.4.6.jar",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/ExtraTiC-1.7.10-1.4.6.jar",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/ExtraTiC-1.7.10-1.4.6.jar",
       "sha256": "59788ba4dc3dcaef029a41b4edff9c65a1161841121a61a7c4e5f8d36ac9c5e5"
     },
     {
       "path": "config/veinminer/general.cfg",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/veinminer-general.cfg",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/veinminer-general.cfg",
       "sha256": "285537511e6757d163d34657f6d130f0842ef7eee3266688739081b21b94624c"
     },
     {
       "path": "config/IguanaTinkerTweaks/main.cfg",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/itt-main.cfg",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/itt-main.cfg",
       "sha256": "920c514d6db48a4485cfca047f9a83d410d67c28532cf0863f55c2e35855c9a7"
     },
     {
       "path": "config/IguanaTinkerTweaks/Modules.cfg",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/itt-Modules.cfg",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/itt-Modules.cfg",
       "sha256": "631743b97151dc65559bba1b14ec6e576021efcd9dce9ff1223e1caf5cbabfd7"
     },
     {
       "path": "config/agricraft/Configuration.cfg",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/agricraft-Configuration.cfg",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/agricraft-Configuration.cfg",
       "sha256": "2ecb279cb5dafcec5df5704f58befafaf134638df8d087ce390b472df9438499"
     },
     {
       "path": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/ae2-AppliedEnergistics2.cfg",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/ae2-AppliedEnergistics2.cfg",
       "sha256": "ae3d18b19b36f5d8ef284a36ee85a5849dfc22316203e30ec3d98ef04bbfd317"
     },
     {
       "path": "config/DraconicEvolution.cfg",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/DraconicEvolution.cfg",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/DraconicEvolution.cfg",
       "sha256": "3000474b43e68bfc60115811b72adfd140e2a0eec5328f627a944f2ddfca07c3"
     },
     {
       "path": "config/Morpheus.cfg",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/Morpheus.cfg",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/Morpheus.cfg",
       "sha256": "cd1ae0b0e1296ff3ba889d88355122ed1f05cf21da6656196c5479bc98b05425"
     },
     {
       "path": "config/cofh/thermalexpansion/common.cfg",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/te-common.cfg",
-      "sha256": "b4e30845ac27932ff902753a8b7aec96c3bd6ff9cf06249540112f4f9970479f"
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/te-common.cfg",
+      "sha256": "f4207fab54ae9187120bc96569100e3119c1ea1251702452cd17708f786271b4"
     },
     {
       "path": "resourcepacks/Fogocraft-Branding.zip",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/Fogocraft-Branding.zip",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/Fogocraft-Branding.zip",
       "sha256": "52638e1498d87daa25f13ec49359024bbd546affd13aa7ea0ea1f8091ad81025"
     },
     {
       "path": "config/hqm/quests.hqm",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/quests.hqm",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/quests.hqm",
       "sha256": "52f09249bd18b1886794bda486e1053d0a5ecc543755eee1f9cb12bfaa8e6937"
     },
     {
       "path": "config/hqm/front.png",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/front.png",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/front.png",
       "sha256": "a9e731109422929dd204e353a510a95b2022f4e9191b06129b773f535151cbd4"
     },
     {
       "path": "config/hqm/hqmconfig.cfg",
-      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.13/hqmconfig.cfg",
+      "url": "https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.14/hqmconfig.cfg",
       "sha256": "61c3192dc3afb467e146b6a6185cc7e418c8b1de8ffcad16331904d0ea88eee1"
     }
   ],

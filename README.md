@@ -12,7 +12,7 @@
 
 ### What's Inside
 - **Guided Questbook** — 4 beginner-friendly chapters (25 quests) covering Tinkers' Construct, Thermal Expansion, Mekanism, Big Reactors, Applied Energistics 2, Modular Force Fields, and Missiles, with fun quality-of-life rewards!
-- **Tech, Storage, Warfare & Endgame** — Mekanism, Thermal Expansion, Big Reactors, Applied Energistics 2 (with Easy Craft), Modular Force Field Systems (MFFS), DefenseTech Missiles, **AgriCraft**, **Draconic Evolution**, **VeinMiner**, **Iguana Tinker Tweaks**, and **ExtraTiC**.
+- **Tech, Storage, Warfare & Endgame** — Mekanism, Thermal Expansion, Big Reactors, Applied Energistics 2 (with Easy Craft + **Wireless Crafting Terminal**), Modular Force Field Systems (MFFS), DefenseTech Missiles, **AgriCraft**, **Draconic Evolution**, **VeinMiner**, **Iguana Tinker Tweaks**, and **ExtraTiC**.
 - **Automatic Pre-Launch Updates** — new mods, quests, and configs sync automatically whenever you click **Launch** in PrismLauncher (without touching your keybinds or waypoints).
 - **Server Pre-Configured** — `lr-generation.tun.ply.gg` is already in your Multiplayer list.
 
@@ -24,6 +24,6 @@
    - Click **Add Instance -> Import**
    - Paste this URL and click **OK**:
      ```
-     https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.15/Fogocraft-v1.0.15.zip
+     https://github.com/GarrettBurroughs/fogocraft/releases/download/v1.0.16/Fogocraft-v1.0.16.zip
      ```
 4. **Launch & Play:** Click **Launch**, then go to **Multiplayer -> Fogocraft** (`lr-generation.tun.ply.gg`)!
